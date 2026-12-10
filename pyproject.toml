@@ -1,0 +1,15 @@
+[project]
+name = "onchain-radar"
+version = "1.0.0"
+description = "Pelacak Transaksi Paus & Dompet Dormant Bitcoin"
+requires-python = ">=3.10"
+dependencies = [
+    "flet"
+]
+
+[tool.flet]
+org = "com.onchain"
+product = "OnChain Radar"
+
+[tool.flet.android.permission]
+"android.permission.INTERNET" = true
